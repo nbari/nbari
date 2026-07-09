@@ -4,6 +4,7 @@
 - :heart_eyes: FreeBSD
 - 🦭 🐘 DBRE
 - :bike: make it work,  :car: make it better,  :airplane: make it fast
+- 🧠 AI accelerates work. Engineering judgment delivers results
 
 <!--
 **nbari/nbari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
