@@ -1,21 +1,36 @@
-### Hi there 👋
+# Hi, I'm Nico 👋
 
-- 🦀 Rust
-- :heart_eyes: FreeBSD
-- 🦭 🐘 DBRE
-- :bike: make it work,  :car: make it better,  :airplane: make it fast
-- 🧠 AI accelerates work. Engineering judgment delivers results
+**Database Reliability Engineer · Platform Engineer · Open Source Developer**
 
-<!--
-**nbari/nbari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I design, build, and operate reliable infrastructure, with a focus on **PostgreSQL, MariaDB, high availability, distributed systems, and automation**.
 
-Here are some ideas to get you started:
+Over 20 years of experience in software and infrastructure engineering, including production database operations, resilient architectures, and platform reliability.
 
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🦀 Rust enthusiast · 🐘 PostgreSQL · ❤️ FreeBSD & Linux
+
+
+### Let's work together
+
+I'm interested in challenging infrastructure problems, particularly those involving **database reliability, high availability, and distributed systems**.
+
+Open to discussing **remote Staff/Principal Engineering roles, architecture engagements, and consulting opportunities**.
+
+*🚲 Make it work. 🚗 Make it better. ✈️ Make it fast.*
+
+### What I work on
+
+- **Database Reliability** — PostgreSQL, MariaDB, Patroni, replication, failover, backup and recovery.
+- **Infrastructure & Platform Engineering** — Linux, Kubernetes, AWS, Terraform, networking, and automation.
+- **Distributed Systems** — High availability, fault tolerance, observability, and resilient architectures.
+- **Software Engineering** — Rust and open-source infrastructure tooling.
+
+### Open source & infrastructure
+
+I build and maintain open-source software focused on databases, infrastructure, automation, and developer tooling.
+
+- 🛠️ [GitHub repositories](https://github.com/nbari?tab=repositories) — Open-source projects, tools, and experiments.
+- ☁️ [AWS Infrastructure](https://nbari.com/aws/) — Cloud infrastructure and architecture work.
+
+---
+
+🧠 *AI accelerates work. Engineering judgment delivers results.*
