@@ -20,7 +20,7 @@ Open to discussing **remote Staff/Principal Engineering roles, architecture enga
 ### What I work on
 
 - **Database Reliability** — PostgreSQL, MariaDB, Patroni, replication, failover, backup and recovery.
-- **Infrastructure & Platform Engineering** — Linux, Kubernetes, AWS, Terraform, networking, and automation.
+- **Infrastructure & Platform Engineering** — Linux, Kubernetes, AWS, OpenTofu/Terraform, OpenBao/Vault, networking, and automation.
 - **Distributed Systems** — High availability, fault tolerance, observability, and resilient architectures.
 - **Software Engineering** — Rust and open-source infrastructure tooling.
 
