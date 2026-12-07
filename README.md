@@ -6,7 +6,7 @@ I design, build, and operate reliable infrastructure, with a focus on **PostgreS
 
 Over 20 years of experience in software and infrastructure engineering, including production database operations, resilient architectures, and platform reliability.
 
-🦀 Rust enthusiast · 🐘 PostgreSQL · ❤️ FreeBSD & Linux
+🦀 Rust enthusiast · 🐘 PostgreSQL · 🦭 MariaDB · ❤️ FreeBSD & Linux
 
 
 ### Let's work together
